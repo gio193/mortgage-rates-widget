@@ -1,0 +1,341 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Aptos;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:0in;
+	line-height:115%;
+	font-size:12.0pt;
+	font-family:"Aptos",sans-serif;}
+.MsoChpDefault
+	{font-family:"Aptos",sans-serif;}
+.MsoPapDefault
+	{margin-bottom:8.0pt;
+	line-height:115%;}
+@page WordSection1
+	{size:8.5in 11.0in;
+	margin:1.0in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US style='word-wrap:break-word'>
+
+<div class=WordSection1>
+
+<p class=MsoNormal>&lt;!DOCTYPE html&gt;</p>
+
+<p class=MsoNormal>&lt;html lang=&quot;en&quot;&gt;</p>
+
+<p class=MsoNormal>&lt;head&gt;</p>
+
+<p class=MsoNormal>  &lt;meta charset=&quot;UTF-8&quot; /&gt;</p>
+
+<p class=MsoNormal>  &lt;meta name=&quot;viewport&quot;
+content=&quot;width=device-width, initial-scale=1&quot; /&gt;</p>
+
+<p class=MsoNormal>  &lt;title&gt;Mortgage Interest Rates&lt;/title&gt;</p>
+
+<p class=MsoNormal>  &lt;link rel=&quot;preconnect&quot;
+href=&quot;https://fonts.googleapis.com&quot;&gt;</p>
+
+<p class=MsoNormal>  &lt;link rel=&quot;preconnect&quot;
+href=&quot;https://fonts.gstatic.com&quot; crossorigin&gt;</p>
+
+<p class=MsoNormal>  &lt;link
+href=&quot;https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap&quot;
+rel=&quot;stylesheet&quot;&gt;</p>
+
+<p class=MsoNormal>  &lt;style&gt;</p>
+
+<p class=MsoNormal>    :root{</p>
+
+<p class=MsoNormal>      --bg: #ffffff;</p>
+
+<p class=MsoNormal>      --panel: #ffffff;</p>
+
+<p class=MsoNormal>      --muted:#64748b;</p>
+
+<p class=MsoNormal>      --text:#0f172a;</p>
+
+<p class=MsoNormal>      --primary:#2563eb;</p>
+
+<p class=MsoNormal>      --success:#16a34a;</p>
+
+<p class=MsoNormal>      --danger:#dc2626;</p>
+
+<p class=MsoNormal>      --border: #e2e8f0;</p>
+
+<p class=MsoNormal>      --soft:#f8fafc;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>    body{</p>
+
+<p class=MsoNormal>      margin:0; display:grid; place-items:center;
+background:var(--bg);</p>
+
+<p class=MsoNormal>      font-family:Inter, system-ui, sans-serif;
+color:var(--text);</p>
+
+<p class=MsoNormal>      padding: 16px;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>    .card{</p>
+
+<p class=MsoNormal>      width: 360px; background: var(--panel);</p>
+
+<p class=MsoNormal>      border:1px solid var(--border); border-radius: 16px;</p>
+
+<p class=MsoNormal>      box-shadow: 0 6px 24px rgba(0,0,0,.08);
+overflow:hidden;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>    .header{</p>
+
+<p class=MsoNormal>      padding:16px;</p>
+
+<p class=MsoNormal>      background:linear-gradient(135deg, #2563eb, #60a5fa,
+#3b82f6);</p>
+
+<p class=MsoNormal>      background-size:200% 200%;</p>
+
+<p class=MsoNormal>      color:white;</p>
+
+<p class=MsoNormal>      animation:gradientShift 6s ease infinite;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>    @keyframes gradientShift {</p>
+
+<p class=MsoNormal>      0% { background-position: 0% 50%; }</p>
+
+<p class=MsoNormal>      50% { background-position: 100% 50%; }</p>
+
+<p class=MsoNormal>      100% { background-position: 0% 50%; }</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>    .title{ font-size:18px; font-weight:700; }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .section-label{</p>
+
+<p class=MsoNormal>      display:flex; align-items:center;
+justify-content:space-between;</p>
+
+<p class=MsoNormal>      padding:10px 12px; background:var(--soft);</p>
+
+<p class=MsoNormal>      border-top:1px solid var(--border);</p>
+
+<p class=MsoNormal>      border-bottom:1px solid var(--border);</p>
+
+<p class=MsoNormal>      font-weight:600;</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>    .updated{ font-weight:500; color:var(--muted);
+font-size:12px; }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    .table{ display:grid; grid-template-columns: 1.2fr .8fr
+.8fr .8fr; row-gap: 8px; }</p>
+
+<p class=MsoNormal>    .th, .td{ padding:10px 12px; font-size:13px; }</p>
+
+<p class=MsoNormal>    .th{ font-weight:600; color:var(--muted);
+border-bottom:1px solid var(--border); }</p>
+
+<p class=MsoNormal>    .row{ display:contents; }</p>
+
+<p class=MsoNormal>    .td{ border-bottom:1px solid var(--border); }</p>
+
+<p class=MsoNormal>    .name{ font-weight:600; }</p>
+
+<p class=MsoNormal>    .change{ font-weight:700; }</p>
+
+<p class=MsoNormal>    .down{ color:var(--success); background:#dcfce7;
+padding:4px 8px; border-radius:6px; display:inline-block; }</p>
+
+<p class=MsoNormal>    .up{ color:var(--danger); background:#fee2e2;
+padding:4px 8px; border-radius:6px; display:inline-block; }</p>
+
+<p class=MsoNormal>    .dash{ color:var(--muted); }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    @media (max-width: 420px){</p>
+
+<p class=MsoNormal>      .card{ width:100%; }</p>
+
+<p class=MsoNormal>    }</p>
+
+<p class=MsoNormal>  &lt;/style&gt;</p>
+
+<p class=MsoNormal>&lt;/head&gt;</p>
+
+<p class=MsoNormal>&lt;body&gt;</p>
+
+<p class=MsoNormal>  &lt;article class=&quot;card&quot; role=&quot;region&quot;
+aria-label=&quot;Mortgage Interest Rates&quot;&gt;</p>
+
+<p class=MsoNormal>    &lt;header class=&quot;header&quot;&gt;</p>
+
+<p class=MsoNormal>      &lt;div class=&quot;title&quot;&gt;Mortgage Interest
+Rates&lt;/div&gt;</p>
+
+<p class=MsoNormal>    &lt;/header&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    &lt;!-- Mortgage News Daily --&gt;</p>
+
+<p class=MsoNormal>    &lt;div class=&quot;section-label&quot;&gt;</p>
+
+<p class=MsoNormal>      &lt;span&gt;Mortgage News Daily&lt;/span&gt;</p>
+
+<p class=MsoNormal>      &lt;span class=&quot;updated&quot;&gt;updated
+daily&lt;/span&gt;</p>
+
+<p class=MsoNormal>    &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    &lt;section class=&quot;table&quot;
+aria-label=&quot;Mortgage News Daily Rates&quot;&gt;</p>
+
+<p class=MsoNormal>      &lt;div class=&quot;th&quot;&gt;Averages&lt;/div&gt;</p>
+
+<p class=MsoNormal>      &lt;div class=&quot;th&quot;
+aria-label=&quot;Current&quot;&gt;Current&lt;/div&gt;</p>
+
+<p class=MsoNormal>      &lt;div class=&quot;th&quot;
+aria-label=&quot;Previous&quot;&gt;Previous&lt;/div&gt;</p>
+
+<p class=MsoNormal>      &lt;div class=&quot;th&quot;
+aria-label=&quot;Change&quot;&gt;Change&lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      &lt;div class=&quot;row&quot;&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;td name&quot;&gt;30 Yr
+Fixed&lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;td&quot;&gt;6.13%&lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;td&quot;&gt;6.19%&lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;td&quot;&gt;&lt;span
+class=&quot;down&quot;&gt;-0.06&lt;/span&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>      &lt;/div&gt;</p>
+
+<p class=MsoNormal>      &lt;div class=&quot;row&quot;&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;td name&quot;&gt;FHA 30
+Yr&lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;td&quot;&gt;5.89%&lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;td&quot;&gt;5.95%&lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;td&quot;&gt;&lt;span
+class=&quot;down&quot;&gt;-0.06&lt;/span&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>      &lt;/div&gt;</p>
+
+<p class=MsoNormal>      &lt;div class=&quot;row&quot;&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;td name&quot;&gt;VA 30
+Yr&lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;td&quot;&gt;5.90%&lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;td&quot;&gt;5.96%&lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;td&quot;&gt;&lt;span
+class=&quot;down&quot;&gt;-0.06&lt;/span&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>      &lt;/div&gt;</p>
+
+<p class=MsoNormal>    &lt;/section&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    &lt;!-- Freddie Mac --&gt;</p>
+
+<p class=MsoNormal>    &lt;div class=&quot;section-label&quot;&gt;</p>
+
+<p class=MsoNormal>      &lt;span&gt;Freddie Mac&lt;/span&gt;</p>
+
+<p class=MsoNormal>      &lt;span class=&quot;updated&quot;&gt;updated
+weekly&lt;/span&gt;</p>
+
+<p class=MsoNormal>    &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    &lt;section class=&quot;table&quot;
+aria-label=&quot;Freddie Mac Rates&quot;&gt;</p>
+
+<p class=MsoNormal>      &lt;div class=&quot;th&quot;&gt;Averages&lt;/div&gt;</p>
+
+<p class=MsoNormal>      &lt;div class=&quot;th&quot;
+aria-label=&quot;Current&quot;&gt;Current&lt;/div&gt;</p>
+
+<p class=MsoNormal>      &lt;div class=&quot;th&quot;
+aria-label=&quot;Previous&quot;&gt;Previous&lt;/div&gt;</p>
+
+<p class=MsoNormal>      &lt;div class=&quot;th&quot;
+aria-label=&quot;Change&quot;&gt;Change&lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>      &lt;div class=&quot;row&quot;&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;td name&quot;&gt;30 Yr
+Fixed&lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;td&quot;&gt;6.19%&lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;td&quot;&gt;6.27%&lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;td&quot;&gt;&lt;span
+class=&quot;down&quot;&gt;-0.08&lt;/span&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>      &lt;/div&gt;</p>
+
+<p class=MsoNormal>    &lt;/section&gt;</p>
+
+<p class=MsoNormal>  &lt;/article&gt;</p>
+
+<p class=MsoNormal>&lt;/body&gt;</p>
+
+<p class=MsoNormal>&lt;/html&gt;</p>
+
+</div>
+
+</body>
+
+</html>
